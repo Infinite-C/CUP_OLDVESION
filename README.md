@@ -1,5 +1,7 @@
 # SkillBank Agentic Search
 
+[简体中文版（含 AutoDL 同机部署 Qwen3.5 9B 说明）](README.zh-CN.md)
+
 用离线轨迹建立技能向量库，再用小型 Transformer 为比赛 Agent 提供逐步指导。支持 ALFWorld、WebShop 和 HotpotQA。仓库附三个领域的规划器、技能卡和向量。Qwen3-Embedding-0.6B INT8 首次使用时从固定版本下载并验证 SHA-256。
 
 ## 云实例怎么选
