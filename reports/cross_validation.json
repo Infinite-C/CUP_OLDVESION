@@ -1,0 +1,86 @@
+{
+  "alfworld": {
+    "trajectories": 300,
+    "folds": [
+      {
+        "states": 580,
+        "primitive_top1": 0.6741379310344827,
+        "plan_exact": 0.3689655172413793,
+        "unseen_plan_states": 0,
+        "unseen_plan_exact_hits": 0
+      },
+      {
+        "states": 568,
+        "primitive_top1": 0.7869718309859155,
+        "plan_exact": 0.4647887323943662,
+        "unseen_plan_states": 0,
+        "unseen_plan_exact_hits": 0
+      },
+      {
+        "states": 591,
+        "primitive_top1": 0.6446700507614214,
+        "plan_exact": 0.35194585448392557,
+        "unseen_plan_states": 0,
+        "unseen_plan_exact_hits": 0
+      }
+    ],
+    "grouping": "normalized goal",
+    "epochs": 5
+  },
+  "webshop": {
+    "trajectories": 300,
+    "folds": [
+      {
+        "states": 971,
+        "primitive_top1": 0.40885684860968075,
+        "plan_exact": 0.0854788877445932,
+        "unseen_plan_states": 4,
+        "unseen_plan_exact_hits": 0
+      },
+      {
+        "states": 762,
+        "primitive_top1": 0.4356955380577428,
+        "plan_exact": 0.08530183727034121,
+        "unseen_plan_states": 1,
+        "unseen_plan_exact_hits": 0
+      },
+      {
+        "states": 1046,
+        "primitive_top1": 0.3078393881453155,
+        "plan_exact": 0.07743785850860421,
+        "unseen_plan_states": 0,
+        "unseen_plan_exact_hits": 0
+      }
+    ],
+    "grouping": "normalized goal",
+    "epochs": 5
+  },
+  "hotpotqa": {
+    "trajectories": 300,
+    "folds": [
+      {
+        "states": 339,
+        "primitive_top1": 0.7846607669616519,
+        "plan_exact": 0.5899705014749262,
+        "unseen_plan_states": 0,
+        "unseen_plan_exact_hits": 0
+      },
+      {
+        "states": 362,
+        "primitive_top1": 0.7292817679558011,
+        "plan_exact": 0.505524861878453,
+        "unseen_plan_states": 2,
+        "unseen_plan_exact_hits": 0
+      },
+      {
+        "states": 355,
+        "primitive_top1": 0.7267605633802817,
+        "plan_exact": 0.5267605633802817,
+        "unseen_plan_states": 0,
+        "unseen_plan_exact_hits": 0
+      }
+    ],
+    "grouping": "normalized goal",
+    "epochs": 5
+  }
+}

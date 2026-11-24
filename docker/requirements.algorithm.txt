@@ -1,0 +1,7 @@
+# CPU baselines; participants may extend their own algorithm image dependencies.
+numpy==2.4.6
+rank-bm25==0.2.2
+onnxruntime==1.23.2
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl#sha256=cb06175284673a581dd91fb1965662ae4ecaba6e5c357aa0ea7bb8b84b6b7eeb

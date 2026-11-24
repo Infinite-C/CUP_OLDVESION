@@ -1,0 +1,230 @@
+[
+  {
+    "seq": [
+      "answer"
+    ],
+    "support": 700,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "evidence supports the answer",
+      "submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "query"
+    ],
+    "support": 700,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms",
+      "candidate evidence snippets and document IDs available"
+    ]
+  },
+  {
+    "seq": [
+      "read"
+    ],
+    "support": 270,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "a document ID was returned",
+      "read a relevant document using its returned ID",
+      "document evidence available"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "answer"
+    ],
+    "support": 538,
+    "source": "hotpotqa/train/bridge/5a710b655542994082a3e50a",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "query"
+    ],
+    "support": 472,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then search documents for specific entity names and bridge terms",
+      "candidate evidence snippets and document IDs available"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "read"
+    ],
+    "support": 270,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then read a relevant document using its returned ID",
+      "document evidence available"
+    ]
+  },
+  {
+    "seq": [
+      "read",
+      "answer"
+    ],
+    "support": 162,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "a document ID was returned",
+      "read a relevant document using its returned ID then submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "query",
+      "answer"
+    ],
+    "support": 366,
+    "source": "hotpotqa/train/bridge/5a710b655542994082a3e50a",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then search documents for specific entity names and bridge terms then submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "query",
+      "query"
+    ],
+    "support": 40,
+    "source": "hotpotqa/train/bridge/5a714b245542994082a3e787",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then search documents for specific entity names and bridge terms then search documents for specific entity names and bridge terms",
+      "candidate evidence snippets and document IDs available"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "query",
+      "read"
+    ],
+    "support": 108,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then search documents for specific entity names and bridge terms then read a relevant document using its returned ID",
+      "document evidence available"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "read",
+      "answer"
+    ],
+    "support": 157,
+    "source": "hotpotqa/train/bridge/5a71088a5542994082a3e4ea",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then read a relevant document using its returned ID then submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "read",
+      "query"
+    ],
+    "support": 131,
+    "source": "hotpotqa/train/bridge/5a713bde5542994082a3e6bc",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then read a relevant document using its returned ID then search documents for specific entity names and bridge terms",
+      "candidate evidence snippets and document IDs available"
+    ]
+  },
+  {
+    "seq": [
+      "query",
+      "read",
+      "read"
+    ],
+    "support": 5,
+    "source": "hotpotqa/train/bridge/5a76db9355429972597f13e8",
+    "fields": [
+      "question or intermediate entity available",
+      "search documents for specific entity names and bridge terms then read a relevant document using its returned ID then read a relevant document using its returned ID",
+      "document evidence available"
+    ]
+  },
+  {
+    "seq": [
+      "read",
+      "query",
+      "answer"
+    ],
+    "support": 96,
+    "source": "hotpotqa/train/bridge/5a7333455542991f9a20c67f",
+    "fields": [
+      "a document ID was returned",
+      "read a relevant document using its returned ID then search documents for specific entity names and bridge terms then submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "read",
+      "query",
+      "query"
+    ],
+    "support": 15,
+    "source": "hotpotqa/train/bridge/5a713bde5542994082a3e6bc",
+    "fields": [
+      "a document ID was returned",
+      "read a relevant document using its returned ID then search documents for specific entity names and bridge terms then search documents for specific entity names and bridge terms",
+      "candidate evidence snippets and document IDs available"
+    ]
+  },
+  {
+    "seq": [
+      "read",
+      "query",
+      "read"
+    ],
+    "support": 22,
+    "source": "hotpotqa/train/bridge/5a713e0f5542994082a3e6df",
+    "fields": [
+      "a document ID was returned",
+      "read a relevant document using its returned ID then search documents for specific entity names and bridge terms then read a relevant document using its returned ID",
+      "document evidence available"
+    ]
+  },
+  {
+    "seq": [
+      "read",
+      "read",
+      "answer"
+    ],
+    "support": 5,
+    "source": "hotpotqa/train/bridge/5a76db9355429972597f13e8",
+    "fields": [
+      "a document ID was returned",
+      "read a relevant document using its returned ID then read a relevant document using its returned ID then submit a concise answer grounded in retrieved evidence",
+      "episode ends"
+    ]
+  }
+]

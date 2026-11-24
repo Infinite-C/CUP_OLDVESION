@@ -1,0 +1,35 @@
+{
+  "alfworld": {
+    "pair": [
+      "open",
+      "take"
+    ],
+    "bank_trajectories": 613,
+    "train_trajectories": 260,
+    "heldout_trajectories": 31,
+    "target_states": 31,
+    "two_step_top1_hits": 0
+  },
+  "webshop": {
+    "pair": [
+      "option",
+      "inspect"
+    ],
+    "bank_trajectories": 594,
+    "train_trajectories": 255,
+    "heldout_trajectories": 44,
+    "target_states": 47,
+    "two_step_top1_hits": 0
+  },
+  "hotpotqa": {
+    "pair": [
+      "read",
+      "query"
+    ],
+    "bank_trajectories": 569,
+    "train_trajectories": 239,
+    "heldout_trajectories": 61,
+    "target_states": 61,
+    "two_step_top1_hits": 0
+  }
+}

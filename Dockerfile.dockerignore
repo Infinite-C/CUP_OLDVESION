@@ -1,0 +1,14 @@
+**
+!requirements-demo.txt
+!algorithms/
+!algorithms/**
+!environments/
+!environments/**
+!examples/
+!examples/**
+!cloud_example.py
+!skillbank_*.py
+algorithms/skillbank/assets/encoder/
+**/__pycache__/
+**/*.pyc
+

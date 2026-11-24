@@ -1,0 +1,525 @@
+[
+  {
+    "seq": [
+      "clean"
+    ],
+    "support": 122,
+    "source": "json_2.1.1/train/pick_clean_then_place_in_recep-Apple-None-DiningTable-19/trial_T20190907_230021_185388",
+    "fields": [
+      "target held and sink reachable",
+      "clean the target with the sink",
+      "target clean"
+    ]
+  },
+  {
+    "seq": [
+      "cool"
+    ],
+    "support": 123,
+    "source": "json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-DiningTable-16/trial_T20190909_075718_480016",
+    "fields": [
+      "target held and fridge reachable",
+      "cool the target with the fridge",
+      "target cooled"
+    ]
+  },
+  {
+    "seq": [
+      "go"
+    ],
+    "support": 700,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "heat"
+    ],
+    "support": 114,
+    "source": "json_2.1.1/train/pick_heat_then_place_in_recep-Apple-None-CounterTop-2/trial_T20190908_112607_841503",
+    "fields": [
+      "target held and microwave reachable",
+      "heat the target with the microwave",
+      "target heated"
+    ]
+  },
+  {
+    "seq": [
+      "move"
+    ],
+    "support": 574,
+    "source": "json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-318/trial_T20190907_143604_622776",
+    "fields": [
+      "target held and destination reachable",
+      "place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "open"
+    ],
+    "support": 246,
+    "source": "json_2.1.1/train/pick_and_place_simple-Book-None-Cabinet-310/trial_T20190908_154222_896076",
+    "fields": [
+      "a closed container is reachable",
+      "open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "take"
+    ],
+    "support": 700,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle",
+      "target is held"
+    ]
+  },
+  {
+    "seq": [
+      "use"
+    ],
+    "support": 105,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "lamp reachable",
+      "switch on the relevant lamp for inspection",
+      "light on"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "move"
+    ],
+    "support": 425,
+    "source": "json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-318/trial_T20190907_143604_622776",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "open"
+    ],
+    "support": 246,
+    "source": "json_2.1.1/train/pick_and_place_simple-Book-None-Cabinet-310/trial_T20190908_154222_896076",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "take"
+    ],
+    "support": 573,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then take the requested object from its current receptacle",
+      "target is held"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "use"
+    ],
+    "support": 105,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then switch on the relevant lamp for inspection",
+      "light on"
+    ]
+  },
+  {
+    "seq": [
+      "move",
+      "go"
+    ],
+    "support": 117,
+    "source": "json_2.1.1/train/pick_two_obj_and_place-AlarmClock-None-SideTable-312/trial_T20190908_024701_173974",
+    "fields": [
+      "target held and destination reachable",
+      "place the held target in the specified destination then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go"
+    ],
+    "support": 646,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "move"
+    ],
+    "support": 4,
+    "source": "json_2.1.1/train/pick_and_place_simple-SoapBottle-None-GarbageCan-413/trial_T20190909_074003_024850",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "clean",
+      "go",
+      "move"
+    ],
+    "support": 85,
+    "source": "json_2.1.1/train/pick_clean_then_place_in_recep-Apple-None-DiningTable-19/trial_T20190907_230021_185388",
+    "fields": [
+      "target held and sink reachable",
+      "clean the target with the sink then go to the relevant receptacle to locate the target then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "clean",
+      "go",
+      "open"
+    ],
+    "support": 36,
+    "source": "json_2.1.1/train/pick_clean_then_place_in_recep-Apple-None-Microwave-14/trial_T20190909_120122_478892",
+    "fields": [
+      "target held and sink reachable",
+      "clean the target with the sink then go to the relevant receptacle to locate the target then open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "cool",
+      "go",
+      "move"
+    ],
+    "support": 71,
+    "source": "json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-DiningTable-16/trial_T20190909_075718_480016",
+    "fields": [
+      "target held and fridge reachable",
+      "cool the target with the fridge then go to the relevant receptacle to locate the target then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "cool",
+      "go",
+      "open"
+    ],
+    "support": 42,
+    "source": "json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012201_694037",
+    "fields": [
+      "target held and fridge reachable",
+      "cool the target with the fridge then go to the relevant receptacle to locate the target then open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "clean",
+      "go"
+    ],
+    "support": 121,
+    "source": "json_2.1.1/train/pick_clean_then_place_in_recep-Apple-None-DiningTable-19/trial_T20190907_230021_185388",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then clean the target with the sink then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "cool",
+      "go"
+    ],
+    "support": 113,
+    "source": "json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-DiningTable-16/trial_T20190909_075718_480016",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then cool the target with the fridge then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "heat",
+      "go"
+    ],
+    "support": 104,
+    "source": "json_2.1.1/train/pick_heat_then_place_in_recep-Apple-None-CounterTop-2/trial_T20190908_112607_841503",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then heat the target with the microwave then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "move",
+      "go"
+    ],
+    "support": 89,
+    "source": "json_2.1.1/train/pick_two_obj_and_place-AlarmClock-None-SideTable-312/trial_T20190908_024701_173974",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then place the held target in the specified destination then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "open",
+      "move"
+    ],
+    "support": 174,
+    "source": "json_2.1.1/train/pick_and_place_simple-Book-None-Cabinet-310/trial_T20190908_154222_896076",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then open the relevant container then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "open",
+      "take"
+    ],
+    "support": 87,
+    "source": "json_2.1.1/train/pick_and_place_simple-Bowl-None-Fridge-6/trial_T20190906_231022_136645",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then open the relevant container then take the requested object from its current receptacle",
+      "target is held"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "take",
+      "go"
+    ],
+    "support": 571,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then take the requested object from its current receptacle then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "go",
+      "use",
+      "take"
+    ],
+    "support": 51,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085406_916808",
+    "fields": [
+      "a destination is available",
+      "go to the relevant receptacle to locate the target then switch on the relevant lamp for inspection then take the requested object from its current receptacle",
+      "target is held"
+    ]
+  },
+  {
+    "seq": [
+      "heat",
+      "go",
+      "move"
+    ],
+    "support": 69,
+    "source": "json_2.1.1/train/pick_heat_then_place_in_recep-Apple-None-CounterTop-2/trial_T20190908_112607_841503",
+    "fields": [
+      "target held and microwave reachable",
+      "heat the target with the microwave then go to the relevant receptacle to locate the target then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "heat",
+      "go",
+      "open"
+    ],
+    "support": 35,
+    "source": "json_2.1.1/train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085309_386416",
+    "fields": [
+      "target held and microwave reachable",
+      "heat the target with the microwave then go to the relevant receptacle to locate the target then open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "move",
+      "go",
+      "open"
+    ],
+    "support": 13,
+    "source": "json_2.1.1/train/pick_two_obj_and_place-Book-None-Desk-309/trial_T20190909_061225_804285",
+    "fields": [
+      "target held and destination reachable",
+      "place the held target in the specified destination then go to the relevant receptacle to locate the target then open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "move",
+      "go",
+      "take"
+    ],
+    "support": 104,
+    "source": "json_2.1.1/train/pick_two_obj_and_place-AlarmClock-None-SideTable-312/trial_T20190908_024701_173974",
+    "fields": [
+      "target held and destination reachable",
+      "place the held target in the specified destination then go to the relevant receptacle to locate the target then take the requested object from its current receptacle",
+      "target is held"
+    ]
+  },
+  {
+    "seq": [
+      "open",
+      "move",
+      "go"
+    ],
+    "support": 28,
+    "source": "json_2.1.1/train/pick_two_obj_and_place-Bread-None-Fridge-7/trial_T20190907_101019_173249",
+    "fields": [
+      "a closed container is reachable",
+      "open the relevant container then place the held target in the specified destination then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "open",
+      "take",
+      "go"
+    ],
+    "support": 86,
+    "source": "json_2.1.1/train/pick_and_place_simple-Bowl-None-Fridge-6/trial_T20190906_231022_136645",
+    "fields": [
+      "a closed container is reachable",
+      "open the relevant container then take the requested object from its current receptacle then go to the relevant receptacle to locate the target",
+      "room contents at this location are visible"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go",
+      "clean"
+    ],
+    "support": 122,
+    "source": "json_2.1.1/train/pick_clean_then_place_in_recep-Apple-None-DiningTable-19/trial_T20190907_230021_185388",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target then clean the target with the sink",
+      "target clean"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go",
+      "cool"
+    ],
+    "support": 123,
+    "source": "json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-DiningTable-16/trial_T20190909_075718_480016",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target then cool the target with the fridge",
+      "target cooled"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go",
+      "heat"
+    ],
+    "support": 114,
+    "source": "json_2.1.1/train/pick_heat_then_place_in_recep-Apple-None-CounterTop-2/trial_T20190908_112607_841503",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target then heat the target with the microwave",
+      "target heated"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go",
+      "move"
+    ],
+    "support": 200,
+    "source": "json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-318/trial_T20190907_143604_622776",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target then place the held target in the specified destination",
+      "target placed"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go",
+      "open"
+    ],
+    "support": 61,
+    "source": "json_2.1.1/train/pick_and_place_simple-Book-None-Cabinet-310/trial_T20190908_154222_896076",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target then open the relevant container",
+      "container contents become visible"
+    ]
+  },
+  {
+    "seq": [
+      "take",
+      "go",
+      "use"
+    ],
+    "support": 54,
+    "source": "json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-303/trial_T20190909_085355_202971",
+    "fields": [
+      "target currently visible at source",
+      "take the requested object from its current receptacle then go to the relevant receptacle to locate the target then switch on the relevant lamp for inspection",
+      "light on"
+    ]
+  }
+]

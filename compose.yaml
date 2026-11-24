@@ -1,0 +1,10 @@
+services:
+  demo:
+    image: skillbank-demo:cpu
+    build: .
+    platform: linux/amd64
+    network_mode: none
+    volumes:
+      - ${DATASET_DIR:-./work/dataset}:/dataset:ro
+      - ${WORK_DIR:-./work}:/work
+

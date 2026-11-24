@@ -1,0 +1,30 @@
+[
+  {
+    "expected": "composition",
+    "state": {
+      "task_id": "explicit-order",
+      "goal": "take the bowl then use the desklamp",
+      "observation": "A bowl and desk lamp are visible.",
+      "available_actions": [
+        "take bowl 1 from desk 1",
+        "use desklamp 1"
+      ],
+      "history": [],
+      "domain": "alfworld"
+    }
+  },
+  {
+    "expected": "fallback",
+    "state": {
+      "task_id": "missing-tool",
+      "goal": "scan the barcode",
+      "observation": "The barcode reader is ready.",
+      "available_actions": [
+        "scan barcode 1",
+        "go to desk 1"
+      ],
+      "history": [],
+      "domain": "alfworld"
+    }
+  }
+]

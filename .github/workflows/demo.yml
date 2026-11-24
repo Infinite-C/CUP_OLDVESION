@@ -1,0 +1,15 @@
+name: CPU demo
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build CPU image
+        run: docker build -t skillbank-demo:ci .
+      - name: Run pretrained examples offline
+        run: docker run --rm --network none --cpus 4 --memory 8g skillbank-demo:ci
+

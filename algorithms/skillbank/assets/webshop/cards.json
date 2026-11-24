@@ -1,0 +1,1244 @@
+[
+  {
+    "seq": [
+      "back"
+    ],
+    "support": 386,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "buy"
+    ],
+    "support": 700,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "all required attributes verified",
+      "purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "inspect"
+    ],
+    "support": 271,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "next"
+    ],
+    "support": 111,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "more results available",
+      "open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "option"
+    ],
+    "support": 490,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "product"
+    ],
+    "support": 700,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "restart"
+    ],
+    "support": 135,
+    "source": "webshop/train/beauty/human_0320",
+    "fields": [
+      "back to search available",
+      "return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "search"
+    ],
+    "support": 700,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "back"
+    ],
+    "support": 113,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "next"
+    ],
+    "support": 64,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "product"
+    ],
+    "support": 243,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "back"
+    ],
+    "support": 271,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "back"
+    ],
+    "support": 42,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "more results available",
+      "open next page of results then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "next"
+    ],
+    "support": 60,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "more results available",
+      "open next page of results then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "product"
+    ],
+    "support": 65,
+    "source": "webshop/train/beauty/human_0166",
+    "fields": [
+      "more results available",
+      "open next page of results then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "back"
+    ],
+    "support": 31,
+    "source": "webshop/train/electronics/human_0000",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "buy"
+    ],
+    "support": 409,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "option"
+    ],
+    "support": 261,
+    "source": "webshop/train/beauty/human_0022",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "back"
+    ],
+    "support": 193,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "buy"
+    ],
+    "support": 118,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "option"
+    ],
+    "support": 448,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "restart",
+      "search"
+    ],
+    "support": 135,
+    "source": "webshop/train/beauty/human_0320",
+    "fields": [
+      "back to search available",
+      "return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "next"
+    ],
+    "support": 66,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "product"
+    ],
+    "support": 664,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "back",
+      "back"
+    ],
+    "support": 33,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then return to results or previous page to compare candidates then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "back",
+      "next"
+    ],
+    "support": 29,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then return to results or previous page to compare candidates then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "back",
+      "product"
+    ],
+    "support": 96,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then return to results or previous page to compare candidates then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "back",
+      "restart"
+    ],
+    "support": 20,
+    "source": "webshop/train/beauty/human_0622",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then return to results or previous page to compare candidates then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "inspect",
+      "back"
+    ],
+    "support": 140,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then inspect product details for requested attributes then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "inspect",
+      "restart"
+    ],
+    "support": 5,
+    "source": "webshop/train/beauty/human_0748",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then inspect product details for requested attributes then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "next",
+      "back"
+    ],
+    "support": 13,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open next page of results then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "next",
+      "next"
+    ],
+    "support": 35,
+    "source": "webshop/train/beauty/human_0594",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open next page of results then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "next",
+      "product"
+    ],
+    "support": 32,
+    "source": "webshop/train/beauty/human_0593",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open next page of results then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "next",
+      "restart"
+    ],
+    "support": 7,
+    "source": "webshop/train/electronics/human_0261",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open next page of results then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "option",
+      "buy"
+    ],
+    "support": 29,
+    "source": "webshop/train/beauty/human_0212",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then select the variant matching the instruction then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "option",
+      "option"
+    ],
+    "support": 26,
+    "source": "webshop/train/beauty/human_1023",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then select the variant matching the instruction then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "product",
+      "back"
+    ],
+    "support": 113,
+    "source": "webshop/train/beauty/human_0252",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open a matching product detail page then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "product",
+      "buy"
+    ],
+    "support": 26,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open a matching product detail page then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "product",
+      "inspect"
+    ],
+    "support": 82,
+    "source": "webshop/train/beauty/human_0055",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open a matching product detail page then inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "product",
+      "option"
+    ],
+    "support": 130,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open a matching product detail page then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "product",
+      "restart"
+    ],
+    "support": 6,
+    "source": "webshop/train/electronics/human_0687",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then open a matching product detail page then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "back",
+      "restart",
+      "search"
+    ],
+    "support": 79,
+    "source": "webshop/train/beauty/human_0320",
+    "fields": [
+      "navigation control visible",
+      "return to results or previous page to compare candidates then return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "back",
+      "back"
+    ],
+    "support": 94,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to results or previous page to compare candidates then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "back",
+      "buy"
+    ],
+    "support": 173,
+    "source": "webshop/train/beauty/human_0033",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to results or previous page to compare candidates then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "back",
+      "inspect"
+    ],
+    "support": 144,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to results or previous page to compare candidates then inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "back",
+      "option"
+    ],
+    "support": 56,
+    "source": "webshop/train/beauty/human_0212",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to results or previous page to compare candidates then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "back",
+      "restart"
+    ],
+    "support": 10,
+    "source": "webshop/train/beauty/human_1072",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to results or previous page to compare candidates then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "inspect",
+      "restart",
+      "search"
+    ],
+    "support": 6,
+    "source": "webshop/train/beauty/human_0748",
+    "fields": [
+      "detail tab available",
+      "inspect product details for requested attributes then return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "back",
+      "back"
+    ],
+    "support": 25,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "more results available",
+      "open next page of results then return to results or previous page to compare candidates then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "back",
+      "product"
+    ],
+    "support": 15,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "more results available",
+      "open next page of results then return to results or previous page to compare candidates then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "back",
+      "restart"
+    ],
+    "support": 4,
+    "source": "webshop/train/beauty/human_0456",
+    "fields": [
+      "more results available",
+      "open next page of results then return to results or previous page to compare candidates then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "next",
+      "back"
+    ],
+    "support": 26,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "more results available",
+      "open next page of results then open next page of results then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "next",
+      "next"
+    ],
+    "support": 35,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "more results available",
+      "open next page of results then open next page of results then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "next",
+      "product"
+    ],
+    "support": 25,
+    "source": "webshop/train/beauty/human_0789",
+    "fields": [
+      "more results available",
+      "open next page of results then open next page of results then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "next",
+      "restart"
+    ],
+    "support": 14,
+    "source": "webshop/train/beauty/human_0363",
+    "fields": [
+      "more results available",
+      "open next page of results then open next page of results then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "product",
+      "back"
+    ],
+    "support": 34,
+    "source": "webshop/train/beauty/human_0748",
+    "fields": [
+      "more results available",
+      "open next page of results then open a matching product detail page then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "product",
+      "buy"
+    ],
+    "support": 6,
+    "source": "webshop/train/beauty/human_0166",
+    "fields": [
+      "more results available",
+      "open next page of results then open a matching product detail page then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "product",
+      "inspect"
+    ],
+    "support": 20,
+    "source": "webshop/train/beauty/human_0465",
+    "fields": [
+      "more results available",
+      "open next page of results then open a matching product detail page then inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "product",
+      "option"
+    ],
+    "support": 16,
+    "source": "webshop/train/beauty/human_0748",
+    "fields": [
+      "more results available",
+      "open next page of results then open a matching product detail page then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "next",
+      "restart",
+      "search"
+    ],
+    "support": 26,
+    "source": "webshop/train/beauty/human_0363",
+    "fields": [
+      "more results available",
+      "open next page of results then return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "back",
+      "next"
+    ],
+    "support": 5,
+    "source": "webshop/train/electronics/human_0854",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then return to results or previous page to compare candidates then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "back",
+      "product"
+    ],
+    "support": 27,
+    "source": "webshop/train/electronics/human_0000",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then return to results or previous page to compare candidates then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "inspect",
+      "back"
+    ],
+    "support": 106,
+    "source": "webshop/train/beauty/human_0339",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then inspect product details for requested attributes then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "option",
+      "back"
+    ],
+    "support": 12,
+    "source": "webshop/train/electronics/human_0761",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then select the variant matching the instruction then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "option",
+      "buy"
+    ],
+    "support": 219,
+    "source": "webshop/train/beauty/human_0022",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then select the variant matching the instruction then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "option",
+      "inspect"
+    ],
+    "support": 42,
+    "source": "webshop/train/beauty/human_0339",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then select the variant matching the instruction then inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "option",
+      "option"
+    ],
+    "support": 67,
+    "source": "webshop/train/beauty/human_0257",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then select the variant matching the instruction then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "option",
+      "restart",
+      "search"
+    ],
+    "support": 5,
+    "source": "webshop/train/beauty/human_1087",
+    "fields": [
+      "requested option visible on product page",
+      "select the variant matching the instruction then return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "back",
+      "back"
+    ],
+    "support": 17,
+    "source": "webshop/train/beauty/human_0748",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then return to results or previous page to compare candidates then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "back",
+      "next"
+    ],
+    "support": 42,
+    "source": "webshop/train/beauty/human_0214",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then return to results or previous page to compare candidates then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "back",
+      "product"
+    ],
+    "support": 166,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then return to results or previous page to compare candidates then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "back",
+      "restart"
+    ],
+    "support": 50,
+    "source": "webshop/train/beauty/human_0320",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then return to results or previous page to compare candidates then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "inspect",
+      "back"
+    ],
+    "support": 187,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then inspect product details for requested attributes then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "option",
+      "back"
+    ],
+    "support": 22,
+    "source": "webshop/train/electronics/human_0000",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then select the variant matching the instruction then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "option",
+      "buy"
+    ],
+    "support": 161,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then select the variant matching the instruction then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "option",
+      "inspect"
+    ],
+    "support": 64,
+    "source": "webshop/train/beauty/human_0526",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then select the variant matching the instruction then inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "option",
+      "option"
+    ],
+    "support": 237,
+    "source": "webshop/train/beauty/human_0022",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then select the variant matching the instruction then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "product",
+      "restart",
+      "search"
+    ],
+    "support": 13,
+    "source": "webshop/train/beauty/human_0465",
+    "fields": [
+      "a listed product ID is visible",
+      "open a matching product detail page then return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  },
+  {
+    "seq": [
+      "restart",
+      "search",
+      "next"
+    ],
+    "support": 19,
+    "source": "webshop/train/beauty/human_0465",
+    "fields": [
+      "back to search available",
+      "return to the search page then search catalog using requested product attributes then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "restart",
+      "search",
+      "product"
+    ],
+    "support": 129,
+    "source": "webshop/train/beauty/human_0320",
+    "fields": [
+      "back to search available",
+      "return to the search page then search catalog using requested product attributes then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "restart",
+      "search",
+      "restart"
+    ],
+    "support": 15,
+    "source": "webshop/train/beauty/human_0789",
+    "fields": [
+      "back to search available",
+      "return to the search page then search catalog using requested product attributes then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "next",
+      "back"
+    ],
+    "support": 7,
+    "source": "webshop/train/beauty/human_1168",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open next page of results then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "next",
+      "next"
+    ],
+    "support": 28,
+    "source": "webshop/train/beauty/human_0092",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open next page of results then open next page of results",
+      "more products visible"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "next",
+      "product"
+    ],
+    "support": 23,
+    "source": "webshop/train/beauty/human_0166",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open next page of results then open a matching product detail page",
+      "specifications and options visible"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "next",
+      "restart"
+    ],
+    "support": 11,
+    "source": "webshop/train/beauty/human_1002",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open next page of results then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "product",
+      "back"
+    ],
+    "support": 166,
+    "source": "webshop/train/beauty/human_0006",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open a matching product detail page then return to results or previous page to compare candidates",
+      "previous page visible"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "product",
+      "buy"
+    ],
+    "support": 86,
+    "source": "webshop/train/beauty/human_0047",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open a matching product detail page then purchase the selected matching variant",
+      "episode ends"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "product",
+      "inspect"
+    ],
+    "support": 135,
+    "source": "webshop/train/beauty/human_0008",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open a matching product detail page then inspect product details for requested attributes",
+      "additional product information visible"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "product",
+      "option"
+    ],
+    "support": 329,
+    "source": "webshop/train/beauty/human_0016",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open a matching product detail page then select the variant matching the instruction",
+      "variant selected"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "product",
+      "restart"
+    ],
+    "support": 7,
+    "source": "webshop/train/beauty/human_0465",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then open a matching product detail page then return to the search page",
+      "search enabled"
+    ]
+  },
+  {
+    "seq": [
+      "search",
+      "restart",
+      "search"
+    ],
+    "support": 46,
+    "source": "webshop/train/beauty/human_0320",
+    "fields": [
+      "product search page visible",
+      "search catalog using requested product attributes then return to the search page then search catalog using requested product attributes",
+      "matching products listed"
+    ]
+  }
+]
