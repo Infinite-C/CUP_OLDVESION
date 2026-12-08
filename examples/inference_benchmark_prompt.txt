@@ -1,0 +1,1 @@
+Explain how a reliable multi-step agent should solve an unfamiliar task by tracking the current state, choosing one action, checking the observation, detecting repeated states, and replanning. Give a detailed, structured answer with concrete examples. Continue until the explanation is complete.

@@ -51,7 +51,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=('build', 'check', 'run', 'verify'))
     parser.add_argument('--dataset', choices=('all', 'alfworld', 'webshop', 'hotpotqa'), default='all')
-    parser.add_argument('--method', default='algorithms/baselines/bm25.py')
+    parser.add_argument('--method', default='algorithms/methods/harness_dynamic.py')
     parser.add_argument('--algorithm-image', default='agentic-algorithm:cpu')
     parser.add_argument('--official-image', default='agentic-official:cpu')
     parser.add_argument('--data', type=Path, default=ROOT / 'data')
@@ -225,12 +225,14 @@ corpus=[{'task_id':'public-'+str(i),'goal':'find object '+str(i),
  'observations':['room '+str(i),'an object'],
  'steps':[{'action':'look','observation':'an object'}]} for i in range(4)]
 state=PlanningInput('new-task','find object 2','room 2',('look',),(),'alfworld')
-for name in ('no_retrieval','random','bm25','dense_static'):
- client=RemoteAlgorithm('http://algorithm:8765','algorithms/baselines/'+name+'.py',domain='alfworld')
+for method in ('algorithms/baselines/no_retrieval.py','algorithms/baselines/random.py',
+ 'algorithms/baselines/bm25.py','algorithms/baselines/dense_static.py',
+ 'algorithms/methods/harness_dynamic.py'):
+ client=RemoteAlgorithm('http://algorithm:8765',method,domain='alfworld')
  client.prepare(corpus); client.reset(state,corpus)
  result=client.get_guidance(state)
  assert isinstance(result.text,str) and result.text
- print('PASS two-container protocol:',name,flush=True)
+ print('PASS two-container protocol:',method,flush=True)
 import asyncio
 from run import restart_algorithm
 asyncio.run(restart_algorithm(client))
